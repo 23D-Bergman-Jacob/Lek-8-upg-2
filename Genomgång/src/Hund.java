@@ -1,7 +1,7 @@
 public class Hund extends Djur implements Dressyr{
 
-    public Hund(double vikt, int energi, boolean lever) {
-        super(vikt, energi, lever);
+    public Hund() {
+        super(5, 20000, true);
     }
 
 
@@ -9,12 +9,10 @@ public class Hund extends Djur implements Dressyr{
     @Override public void Läte() {
         System.out.println("woff!");
     }
-
-
-    
-    
-    
-
+public void Spåra(String byt)
+{
+   System.out.println("Hunden spårar "+ byt);
+}
 public void Sit()
 {
     System.out.println("Hunden sitter");
